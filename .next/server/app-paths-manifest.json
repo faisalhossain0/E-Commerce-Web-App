@@ -1,0 +1,15 @@
+{
+  "/admin/page": "app/admin/page.js",
+  "/admin/analytics/page": "app/admin/analytics/page.js",
+  "/admin/customers/page": "app/admin/customers/page.js",
+  "/admin/products/page": "app/admin/products/page.js",
+  "/admin/notifications/page": "app/admin/notifications/page.js",
+  "/admin/appearance/page": "app/admin/appearance/page.js",
+  "/page": "app/page.js",
+  "/contact/page": "app/contact/page.js",
+  "/blog/page": "app/blog/page.js",
+  "/deals/page": "app/deals/page.js",
+  "/categories/page": "app/categories/page.js",
+  "/not-found": "app/not-found.js",
+  "/shop/page": "app/shop/page.js"
+}
